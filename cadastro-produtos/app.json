@@ -1,0 +1,8 @@
+{
+  "android": {
+    "package": "com.anonymous.cadastroprodutos"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.cadastroprodutos"
+  }
+}
